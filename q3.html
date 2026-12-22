@@ -49,8 +49,21 @@
   
     
       <footer>
-          <p>Haiden Murphy @2026</p>
+          <p>© Haiden Murphy <year></year></p>
       </footer>
   
   </body>
+  
+  <script>
+    class Year extends HTMLElement{
+          connectedCallback(){
+              let nYear = new Date(today.getFullYear());
+              
+              this.innerHTML = nYear;
+          }
+      }
+  
+      customElements.define("year", Year);
+  </script>
+  
 </html>
