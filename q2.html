@@ -3,13 +3,22 @@
 
 <head>
     <style>
+        p
+        {
+            color: red;
+        }
     </style>
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
+    <div class="form-group">
+        <label for="ask">ask me anything</label>
+        <input class="form-control" id="ask" type="text" name="ask">
+    </div>
+    
     <x-magic />
+        
     <script>
         class Magic8Ball extends HTMLElement{
             connectedCallback(){
